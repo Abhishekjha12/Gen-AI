@@ -1,0 +1,25 @@
+# Virtual environments
+.venv/
+venv/
+env/
+testenv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+
+# Temporary files
+tempCodeRunnerFile.py
+
+# IDE settings
+.vscode/
+.idea/
+
+# Build files
+build/
+dist/
+*.egg-info/
